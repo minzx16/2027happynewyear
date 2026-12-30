@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241322">
+  <title>20.27초를 잡아라! | 2027 NEW YEAR</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gowun+Batang:wght@400;700&display=swap');
+
+:root{
+  --wine:#54283a;--wine2:#78394d;--gold:#d9ad58;--cream:#fff8ec;
+  --ink:#2b1b29;--muted:#987d85;--line:#eadcc9;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;padding:24px 18px 30px;overflow-x:hidden;
+  color:var(--ink);font-family:'Gowun Dodum',system-ui,sans-serif;
+  background:radial-gradient(ellipse at 50% 0%,#fff5df 0%,#f5e8d8 48%,#e9d9d0 100%);
+}
+.ambient{position:fixed;width:380px;height:380px;border-radius:50%;filter:blur(2px);opacity:.42;pointer-events:none;z-index:-1}
+.ambient-one{top:-180px;left:-130px;background:radial-gradient(circle,#d7ae68,transparent 68%)}
+.ambient-two{right:-170px;bottom:-190px;background:radial-gradient(circle,#9b6371,transparent 68%)}
+.page{width:min(100%,960px);margin:0 auto}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 auto 18px;color:#765463;font-size:11px;letter-spacing:2px;font-weight:bold}
+.brand-mark{color:#b88a3f;font-size:18px;margin-right:5px}
+.year-pill{border:1px solid #cdb58f;border-radius:30px;padding:7px 12px;color:#896b50;white-space:nowrap}
+.hero{
+  min-height:350px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px;
+  position:relative;overflow:hidden;padding:34px 42px;border-radius:28px;
+  color:#fff5dc;background:linear-gradient(125deg,#351b30 0%,#54283a 48%,#81475a 100%);
+  box-shadow:0 20px 45px #56324730,inset 0 1px #ffffff30;
+}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#d7ae5833,transparent 35%),linear-gradient(115deg,transparent 40%,#ffffff08 70%);pointer-events:none}
+.hero:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #e7c98730;border-radius:50%;right:10%;top:12%;box-shadow:0 0 0 22px #e7c98709,0 0 0 48px #e7c98707}
+.hero-copy{position:relative;z-index:2}
+.eyebrow{display:flex;align-items:center;gap:9px;font-size:10px;letter-spacing:2.5px;color:#e7c987;font-weight:bold}
+.eyebrow span{width:20px;height:1px;background:#d9ad58}
+h1{font-family:'Gowun Batang',serif;font-size:clamp(45px,7vw,76px);line-height:1.12;letter-spacing:-4px;margin:20px 0 12px;color:#fff8ec}
+h1 em{font-style:normal;color:#f0cb7d;text-shadow:0 4px 18px #e0b65b30}
+.subtitle{font-size:14px;color:#ead9d1;line-height:1.7}
+.hero-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}
+.hero-tags span{border:1px solid #f3d99b55;border-radius:30px;padding:7px 11px;font-size:11px;color:#f5dfb0;background:#ffffff0b}
+.sheep-stage{height:300px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.sheep-art{width:min(100%,340px);height:auto;position:relative;z-index:2;filter:drop-shadow(0 13px 13px #1b102044);animation:bob 4s ease-in-out infinite}
+.orbit{position:absolute;border:1px solid #e6c77c55;border-radius:50%;transform:rotate(-20deg)}
+.orbit-a{width:285px;height:205px}.orbit-b{width:330px;height:250px;transform:rotate(35deg);border-color:#fff0d326}
+.spark{position:absolute;color:#f3d184;font-size:25px;z-index:3;animation:twinkle 2s ease-in-out infinite}
+.spark-a{top:24px;left:18%}.spark-b{right:8%;top:55px;animation-delay:.6s}.spark-c{bottom:35px;left:12%;animation-delay:1s}.spark-d{right:14%;bottom:30px;animation-delay:1.4s}
+.year-seal{position:absolute;right:0;bottom:13px;z-index:4;width:62px;height:62px;border:2px solid #e7c987;border-radius:50%;background:#6d3548;color:#f5d99d;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);box-shadow:0 5px 20px #1c0d1b55}
+.year-seal span{font-size:10px}.year-seal strong{font-family:serif;font-size:24px;line-height:1}
+.game-card{
+  width:min(100%,650px);margin:-23px auto 0;position:relative;z-index:5;padding:27px 32px 22px;
+  background:linear-gradient(145deg,#fffdf8,#fff8ed);border:1px solid #fff;border-radius:25px;
+  box-shadow:0 18px 55px #56324720,0 2px 8px #5632470d;
+}
+.card-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mini-label{margin:0 0 4px;font-size:9px;letter-spacing:2px;color:#ae8950;font-weight:bold}
+h2{font-family:'Gowun Batang',serif;font-size:24px;margin:0;color:var(--wine)}
+.target-chip{display:flex;flex-direction:column;align-items:flex-end;padding:8px 13px;border-radius:12px;background:#f5ecdc;border:1px solid #ead9b9}
+.target-chip span{font-size:10px;color:#927a67}.target-chip strong{font-size:23px;color:#9e7537;line-height:1.2;font-variant-numeric:tabular-nums}
+.target-chip small{font-size:12px;margin-left:3px}
+.timer-wrap{margin:22px auto 12px;max-width:390px}
+.timer-ring{width:100%;aspect-ratio:2.45/1;border-radius:18px;padding:2px;background:linear-gradient(120deg,#d8b76f,#f6e4b5,#a97842);box-shadow:0 8px 22px #9b774326}
+.ring-inner{height:100%;border-radius:16px;background:radial-gradient(ellipse at 50% 0%,#fff9ed,#f8eddf);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.timer-label{font-size:9px;letter-spacing:3px;color:#a38b78;font-weight:bold}
+.timer{font-size:clamp(58px,10vw,78px);font-weight:bold;letter-spacing:-4px;color:#54283a;line-height:1.05;font-variant-numeric:tabular-nums}
+.timer-unit{font-size:9px;letter-spacing:3px;color:#ae987f}
+.progress-area{margin:13px 5px 0}
+.progress-track{height:6px;background:#eee4d5;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#b17b45,#e1bf70);border-radius:20px;transition:width .04s linear}
+.progress-caption{display:flex;justify-content:space-between;font-size:9px;letter-spacing:1px;color:#a38b78;margin-top:5px}
+.status-line{display:flex;align-items:center;justify-content:center;gap:8px;min-height:25px;color:#8e737a;font-size:12px;margin:10px 0 12px}
+.status-dot{width:7px;height:7px;background:#c4a15d;border-radius:50%;box-shadow:0 0 0 4px #c4a15d20}
+.status-dot.live{background:#4f9669;box-shadow:0 0 0 4px #4f966920;animation:pulse 1s infinite}
+.status-dot.win{background:#4f9669}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{border:0;border-radius:13px;padding:15px 10px;font-family:inherit;font-size:16px;font-weight:bold;cursor:pointer;transition:transform .15s,filter .15s,box-shadow .15s}
+.btn:hover:not(:disabled),.btn-reset:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.btn:active,.btn-reset:active{transform:translateY(1px)}
+.btn:disabled{opacity:.42;cursor:not-allowed}
+.btn span{font-size:13px;margin-right:6px}
+.btn-start{background:linear-gradient(135deg,#557b5e,#386448);color:white;box-shadow:0 5px 12px #38644830}
+.btn-stop{background:linear-gradient(135deg,#93475a,#682c42);color:white;box-shadow:0 5px 12px #682c4230}
+.btn-reset{width:100%;margin-top:9px;border:1px solid #e7dac7;background:#f5eee3;color:#725263;padding:11px;font-family:inherit;font-weight:bold;font-size:13px;border-radius:12px;cursor:pointer;transition:.15s}
+.result-box{display:flex;align-items:center;gap:12px;margin-top:15px;padding:13px 15px;border-radius:14px;background:#f5f0e5;border:1px solid #eee3d1;color:#654454;position:relative;overflow:hidden}
+.result-icon{font-size:27px;flex-shrink:0}
+.result-box strong{font-family:'Gowun Batang',serif;font-size:16px}
+.result-box p{margin:3px 0 0;font-size:11px;color:#987d85}
+.result-box.winner{background:linear-gradient(110deg,#e7f2e5,#f4f5df);border-color:#c8dfbd;color:#356344;box-shadow:0 5px 18px #6a9a6520}
+.result-box.winner p{color:#557b5e}
+.result-box.try-again{background:#f8eee9;border-color:#ecd8d0}
+.confetti{margin-left:auto;color:#b88a3f;font-size:22px;letter-spacing:3px}
+.rule{text-align:center;margin:13px 0 0;color:#a08c7b;font-size:10px}
+.rule b{color:#79543e}
+footer{display:flex;justify-content:space-between;gap:12px;width:min(100%,650px);margin:17px auto 0;color:#927c7b;font-size:10px;letter-spacing:1px}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
+@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #4f966910}}
+@media(max-width:650px){
+ body{padding:13px 11px 22px}
+ .topline{font-size:9px;letter-spacing:1px}.year-pill{font-size:8px;padding:6px 8px}
+ .hero{grid-template-columns:1fr;gap:0;padding:26px 22px 12px;min-height:0;text-align:center}
+ .eyebrow{justify-content:center;font-size:8px;letter-spacing:1.5px}
+ h1{font-size:54px;margin:13px 0 8px}
+ .subtitle{font-size:12px;margin:0}
+ .hero-tags{justify-content:center;margin-top:15px}
+ .hero-tags span{font-size:9px;padding:6px 9px}
+ .sheep-stage{height:215px;margin-top:-3px}
+ .sheep-art{width:245px}
+ .orbit-a{width:220px;height:160px}.orbit-b{width:260px;height:190px}
+ .year-seal{right:7%;bottom:3px;width:49px;height:49px}
+ .year-seal strong{font-size:19px}
+ .game-card{margin-top:-12px;padding:20px 16px 17px}
+ h2{font-size:20px}.target-chip strong{font-size:20px}
+ .timer-wrap{margin-top:18px}
+ .timer-ring{aspect-ratio:2.2/1}
+ footer{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+    /* GitHub Pages 단일 파일 배포용 보정 */
+    html { width: 100%; overflow-x: hidden; }
+    img, svg { max-width: 100%; }
+    button { -webkit-tap-highlight-color: transparent; }
+    @media (max-width: 380px) {
+      .topline { align-items: flex-start; flex-direction: column; }
+      .hero { padding-left: 16px; padding-right: 16px; }
+      h1 { font-size: 47px; letter-spacing: -2px; }
+      .game-card { padding-left: 13px; padding-right: 13px; }
+      .timer { font-size: 58px; }
+      footer { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page">
+    <header class="topline">
+      <div class="brand"><span class="brand-mark">✦</span> YUBONG NEW YEAR FESTIVAL</div>
+      <div class="year-pill">２０２７ · YEAR OF THE GOAT</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE LUCKY SECOND CHALLENGE <span></span></p>
+        <h1>20.27초를<br><em>잡아라!</em></h1>
+        <p class="subtitle">딱 한 번의 타이밍, 새해 행운의 주인공은 누구?</p>
+        <div class="hero-tags"><span>🐑 양의 해</span><span>✧ 행운의 도전</span><span>★ 선물 이벤트</span></div>
+      </div>
+
+      <div class="sheep-stage" aria-label="왕관을 쓴 귀여운 양 일러스트">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+        <div class="spark spark-c">✦</div><div class="spark spark-d">✧</div>
+        <svg class="sheep-art" viewBox="0 0 360 330" role="img" aria-label="왕관을 쓴 흰 양">
+          <ellipse cx="177" cy="287" rx="112" ry="15" fill="#130d19" opacity=".22"/>
+          <path d="M107 239 Q80 256 85 286 L116 286 L130 250 M220 245 Q244 259 242 286 L270 286 L264 249" fill="#e9c7aa" stroke="#7c5260" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M104 286 Q99 300 122 301 L139 297 L136 286 M239 286 Q235 300 258 301 L276 296 L270 286" fill="#f4d8bb" stroke="#7c5260" stroke-width="4"/>
+          <ellipse cx="178" cy="205" rx="116" ry="83" fill="#fffaf0" stroke="#d9c6b6" stroke-width="5"/>
+          <g fill="#fffaf0" stroke="#d9c6b6" stroke-width="4">
+            <circle cx="92" cy="174" r="43"/><circle cx="119" cy="130" r="43"/><circle cx="166" cy="119" r="46"/>
+            <circle cx="214" cy="128" r="44"/><circle cx="251" cy="166" r="42"/><circle cx="91" cy="221" r="39"/><circle cx="252" cy="222" r="39"/>
+          </g>
+          <path d="M111 168 Q86 137 70 154 Q55 171 83 195Z" fill="#f2b8b2" stroke="#c88e91" stroke-width="4"/>
+          <path d="M239 168 Q263 137 280 154 Q295 171 267 195Z" fill="#f2b8b2" stroke="#c88e91" stroke-width="4"/>
+          <ellipse cx="176" cy="199" rx="77" ry="84" fill="#f6d9bd" stroke="#a87976" stroke-width="5"/>
+          <ellipse cx="145" cy="190" rx="7" ry="10" fill="#392631"/><ellipse cx="207" cy="190" rx="7" ry="10" fill="#392631"/>
+          <circle cx="142" cy="187" r="2.5" fill="#fff"/><circle cx="204" cy="187" r="2.5" fill="#fff"/>
+          <ellipse cx="124" cy="216" rx="13" ry="8" fill="#e99b9c" opacity=".65"/><ellipse cx="228" cy="216" rx="13" ry="8" fill="#e99b9c" opacity=".65"/>
+          <path d="M165 211 Q176 222 188 211 Q184 233 176 233 Q168 232 165 211Z" fill="#a95e6b"/>
+          <path d="M176 233 Q167 246 156 236 M176 233 Q185 246 196 236" fill="none" stroke="#875568" stroke-width="4" stroke-linecap="round"/>
+          <path d="M132 119 L142 78 L169 100 L194 58 L215 101 L240 83 L235 132Z" fill="#d9ad58" stroke="#9e7135" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="142" cy="82" r="6" fill="#fff0b8"/><circle cx="194" cy="63" r="7" fill="#fff0b8"/><circle cx="235" cy="87" r="6" fill="#fff0b8"/>
+          <path d="M120 282 Q111 300 121 309 M235 282 Q245 300 235 309" fill="none" stroke="#f5d9be" stroke-width="9" stroke-linecap="round"/>
+          <path d="M82 109 Q58 92 49 108 M270 111 Q291 91 303 107" fill="none" stroke="#fff0d0" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <div class="year-seal"><span>행운</span><strong>福</strong></div>
+      </div>
+    </section>
+
+    <section class="game-card">
+      <div class="card-heading">
+        <div><p class="mini-label">YOUR MOMENT OF LUCK</p><h2>행운의 스톱워치</h2></div>
+        <div class="target-chip"><span>목표 시간</span><strong>20.27<small>초</small></strong></div>
+      </div>
+      <div class="timer-wrap">
+        <div class="timer-ring"><div class="ring-inner">
+          <div class="timer-label">STOPWATCH</div>
+          <div id="time" class="timer">00.00</div>
+          <div class="timer-unit">SECONDS</div>
+        </div></div>
+        <div class="progress-area"><div class="progress-track"><div id="progress" class="progress-fill"></div></div><div class="progress-caption"><span>START</span><span>20.27 SEC</span></div></div>
+      </div>
+      <div id="status" class="status-line"><span class="status-dot"></span> 시작 버튼을 누르고 감각으로 맞춰 보세요!</div>
+      <div class="controls">
+        <button id="start" class="btn btn-start"><span>▶</span> 시작</button>
+        <button id="stop" class="btn btn-stop" disabled><span>■</span> 정지</button>
+      </div>
+      <button id="reset" class="btn-reset">↻　다음 참가자</button>
+      <div id="result" class="result-box" aria-live="polite">
+        <div class="result-icon">🍀</div><div><strong>행운을 빌어요!</strong><p>20.27초를 정확히 맞히면 선물의 주인공!</p></div>
+      </div>
+      <p class="rule">당첨 기준 · 측정 시간을 소수점 둘째 자리까지 반올림했을 때 <b>20.27초</b></p>
+    </section>
+
+    <footer><span>✦ GOOD LUCK IN 2027 ✦</span><span>새해 복 많이 받으세요!</span></footer>
+  </main>
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    const timeEl=$('time'), progressEl=$('progress'), statusEl=$('status');
+    const resultEl=$('result'), startBtn=$('start'), stopBtn=$('stop'), resetBtn=$('reset');
+    const TARGET=2027;
+    let running=false, startAt=0, elapsed=0, raf=0;
+    const format=ms=>(ms/1000).toFixed(2);
+    function draw(ms){ timeEl.textContent=format(ms); progressEl.style.width=Math.min(100,ms/20270*100)+'%'; }
+    function tick(){ if(!running)return; elapsed=performance.now()-startAt; draw(elapsed); raf=requestAnimationFrame(tick); }
+    function ready(){
+      resultEl.className='result-box';
+      resultEl.innerHTML='<div class="result-icon">🍀</div><div><strong>행운을 빌어요!</strong><p>20.27초를 정확히 맞히면 선물의 주인공!</p></div>';
+    }
+    startBtn.addEventListener('click',()=>{
+      if(running)return;
+      elapsed=0; startAt=performance.now(); running=true;
+      resultEl.className='result-box';
+      resultEl.innerHTML='<div class="result-icon">⏱️</div><div><strong>도전 진행 중!</strong><p>집중해서 행운의 20.27초를 맞혀 보세요.</p></div>';
+      statusEl.innerHTML='<span class="status-dot live"></span> 시간이 흐르고 있어요. 타이밍을 잡으세요!';
+      startBtn.disabled=true; stopBtn.disabled=false; tick();
+    });
+    stopBtn.addEventListener('click',()=>{
+      if(!running)return;
+      elapsed=performance.now()-startAt; running=false; cancelAnimationFrame(raf); draw(elapsed);
+      startBtn.disabled=false; stopBtn.disabled=true;
+      const score=Math.round(elapsed/10);
+      if(score===TARGET){
+        statusEl.innerHTML='<span class="status-dot win"></span> 목표 시간 달성!';
+        resultEl.className='result-box winner';
+        resultEl.innerHTML='<div class="result-icon">🎉</div><div><strong>당첨입니다!</strong><p>20.27초 성공! 축하합니다. 선물을 받아 가세요!</p></div><div class="confetti">✦ ✧ ★</div>';
+      }else{
+        const diff=Math.abs(score-TARGET)/100;
+        statusEl.innerHTML='<span class="status-dot"></span> 도전 종료 · 다시 도전해 보세요!';
+        resultEl.className='result-box try-again';
+        resultEl.innerHTML='<div class="result-icon">🐑</div><div><strong>아쉽습니다!</strong><p>기록 '+format(elapsed)+'초 · 목표와 '+diff.toFixed(2)+'초 차이</p></div>';
+      }
+    });
+    resetBtn.addEventListener('click',()=>{
+      running=false; cancelAnimationFrame(raf); elapsed=0; draw(0);
+      startBtn.disabled=false; stopBtn.disabled=true;
+      statusEl.innerHTML='<span class="status-dot"></span> 다음 참가자 차례! 준비되셨나요?';
+      ready();
+    });
+  })();
+  </script>
+</body>
+</html>
