@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241322">
+  <title>20.27초를 잡아라! | 2027 NEW YEAR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page">
+    <header class="topline">
+      <div class="brand"><span class="brand-mark">✦</span> YUBONG NEW YEAR FESTIVAL</div>
+      <div class="year-pill">２０２７ · YEAR OF THE GOAT</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE LUCKY SECOND CHALLENGE <span></span></p>
+        <h1>20.27초를<br><em>잡아라!</em></h1>
+        <p class="subtitle">딱 한 번의 타이밍, 새해 행운의 주인공은 누구?</p>
+        <div class="hero-tags"><span>🐑 양의 해</span><span>✧ 행운의 도전</span><span>★ 선물 이벤트</span></div>
+      </div>
+
+      <div class="sheep-stage" aria-label="왕관을 쓴 귀여운 양 일러스트">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+        <div class="spark spark-c">✦</div><div class="spark spark-d">✧</div>
+        <svg class="sheep-art" viewBox="0 0 360 330" role="img" aria-label="왕관을 쓴 흰 양">
+          <ellipse cx="177" cy="287" rx="112" ry="15" fill="#130d19" opacity=".22"/>
+          <path d="M107 239 Q80 256 85 286 L116 286 L130 250 M220 245 Q244 259 242 286 L270 286 L264 249" fill="#e9c7aa" stroke="#7c5260" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M104 286 Q99 300 122 301 L139 297 L136 286 M239 286 Q235 300 258 301 L276 296 L270 286" fill="#f4d8bb" stroke="#7c5260" stroke-width="4"/>
+          <ellipse cx="178" cy="205" rx="116" ry="83" fill="#fffaf0" stroke="#d9c6b6" stroke-width="5"/>
+          <g fill="#fffaf0" stroke="#d9c6b6" stroke-width="4">
+            <circle cx="92" cy="174" r="43"/><circle cx="119" cy="130" r="43"/><circle cx="166" cy="119" r="46"/>
+            <circle cx="214" cy="128" r="44"/><circle cx="251" cy="166" r="42"/><circle cx="91" cy="221" r="39"/><circle cx="252" cy="222" r="39"/>
+          </g>
+          <path d="M111 168 Q86 137 70 154 Q55 171 83 195Z" fill="#f2b8b2" stroke="#c88e91" stroke-width="4"/>
+          <path d="M239 168 Q263 137 280 154 Q295 171 267 195Z" fill="#f2b8b2" stroke="#c88e91" stroke-width="4"/>
+          <ellipse cx="176" cy="199" rx="77" ry="84" fill="#f6d9bd" stroke="#a87976" stroke-width="5"/>
+          <ellipse cx="145" cy="190" rx="7" ry="10" fill="#392631"/><ellipse cx="207" cy="190" rx="7" ry="10" fill="#392631"/>
+          <circle cx="142" cy="187" r="2.5" fill="#fff"/><circle cx="204" cy="187" r="2.5" fill="#fff"/>
+          <ellipse cx="124" cy="216" rx="13" ry="8" fill="#e99b9c" opacity=".65"/><ellipse cx="228" cy="216" rx="13" ry="8" fill="#e99b9c" opacity=".65"/>
+          <path d="M165 211 Q176 222 188 211 Q184 233 176 233 Q168 232 165 211Z" fill="#a95e6b"/>
+          <path d="M176 233 Q167 246 156 236 M176 233 Q185 246 196 236" fill="none" stroke="#875568" stroke-width="4" stroke-linecap="round"/>
+          <path d="M132 119 L142 78 L169 100 L194 58 L215 101 L240 83 L235 132Z" fill="#d9ad58" stroke="#9e7135" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="142" cy="82" r="6" fill="#fff0b8"/><circle cx="194" cy="63" r="7" fill="#fff0b8"/><circle cx="235" cy="87" r="6" fill="#fff0b8"/>
+          <path d="M120 282 Q111 300 121 309 M235 282 Q245 300 235 309" fill="none" stroke="#f5d9be" stroke-width="9" stroke-linecap="round"/>
+          <path d="M82 109 Q58 92 49 108 M270 111 Q291 91 303 107" fill="none" stroke="#fff0d0" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <div class="year-seal"><span>행운</span><strong>福</strong></div>
+      </div>
+    </section>
+
+    <section class="game-card">
+      <div class="card-heading">
+        <div><p class="mini-label">YOUR MOMENT OF LUCK</p><h2>행운의 스톱워치</h2></div>
+        <div class="target-chip"><span>목표 시간</span><strong>20.27<small>초</small></strong></div>
+      </div>
+      <div class="timer-wrap">
+        <div class="timer-ring"><div class="ring-inner">
+          <div class="timer-label">STOPWATCH</div>
+          <div id="time" class="timer">00.00</div>
+          <div class="timer-unit">SECONDS</div>
+        </div></div>
+        <div class="progress-area"><div class="progress-track"><div id="progress" class="progress-fill"></div></div><div class="progress-caption"><span>START</span><span>20.27 SEC</span></div></div>
+      </div>
+      <div id="status" class="status-line"><span class="status-dot"></span> 시작 버튼을 누르고 감각으로 맞춰 보세요!</div>
+      <div class="controls">
+        <button id="start" class="btn btn-start"><span>▶</span> 시작</button>
+        <button id="stop" class="btn btn-stop" disabled><span>■</span> 정지</button>
+      </div>
+      <button id="reset" class="btn-reset">↻　다음 참가자</button>
+      <div id="result" class="result-box" aria-live="polite">
+        <div class="result-icon">🍀</div><div><strong>행운을 빌어요!</strong><p>20.27초를 정확히 맞히면 선물의 주인공!</p></div>
+      </div>
+      <p class="rule">당첨 기준 · 측정 시간을 소수점 둘째 자리까지 반올림했을 때 <b>20.27초</b></p>
+    </section>
+
+    <footer><span>✦ GOOD LUCK IN 2027 ✦</span><span>새해 복 많이 받으세요!</span></footer>
+  </main>
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    const timeEl=$('time'), progressEl=$('progress'), statusEl=$('status');
+    const resultEl=$('result'), startBtn=$('start'), stopBtn=$('stop'), resetBtn=$('reset');
+    const TARGET=2027;
+    let running=false, startAt=0, elapsed=0, raf=0;
+    const format=ms=>(ms/1000).toFixed(2);
+    function draw(ms){ timeEl.textContent=format(ms); progressEl.style.width=Math.min(100,ms/20270*100)+'%'; }
+    function tick(){ if(!running)return; elapsed=performance.now()-startAt; draw(elapsed); raf=requestAnimationFrame(tick); }
+    function ready(){
+      resultEl.className='result-box';
+      resultEl.innerHTML='<div class="result-icon">🍀</div><div><strong>행운을 빌어요!</strong><p>20.27초를 정확히 맞히면 선물의 주인공!</p></div>';
+    }
+    startBtn.addEventListener('click',()=>{
+      if(running)return;
+      elapsed=0; startAt=performance.now(); running=true;
+      resultEl.className='result-box';
+      resultEl.innerHTML='<div class="result-icon">⏱️</div><div><strong>도전 진행 중!</strong><p>집중해서 행운의 20.27초를 맞혀 보세요.</p></div>';
+      statusEl.innerHTML='<span class="status-dot live"></span> 시간이 흐르고 있어요. 타이밍을 잡으세요!';
+      startBtn.disabled=true; stopBtn.disabled=false; tick();
+    });
+    stopBtn.addEventListener('click',()=>{
+      if(!running)return;
+      elapsed=performance.now()-startAt; running=false; cancelAnimationFrame(raf); draw(elapsed);
+      startBtn.disabled=false; stopBtn.disabled=true;
+      const score=Math.round(elapsed/10);
+      if(score===TARGET){
+        statusEl.innerHTML='<span class="status-dot win"></span> 목표 시간 달성!';
+        resultEl.className='result-box winner';
+        resultEl.innerHTML='<div class="result-icon">🎉</div><div><strong>당첨입니다!</strong><p>20.27초 성공! 축하합니다. 선물을 받아 가세요!</p></div><div class="confetti">✦ ✧ ★</div>';
+      }else{
+        const diff=Math.abs(score-TARGET)/100;
+        statusEl.innerHTML='<span class="status-dot"></span> 도전 종료 · 다시 도전해 보세요!';
+        resultEl.className='result-box try-again';
+        resultEl.innerHTML='<div class="result-icon">🐑</div><div><strong>아쉽습니다!</strong><p>기록 '+format(elapsed)+'초 · 목표와 '+diff.toFixed(2)+'초 차이</p></div>';
+      }
+    });
+    resetBtn.addEventListener('click',()=>{
+      running=false; cancelAnimationFrame(raf); elapsed=0; draw(0);
+      startBtn.disabled=false; stopBtn.disabled=true;
+      statusEl.innerHTML='<span class="status-dot"></span> 다음 참가자 차례! 준비되셨나요?';
+      ready();
+    });
+  })();
+  </script>
+</body>
+</html>
